@@ -477,103 +477,103 @@
           },
           {
             "uid": "BUFF_BASE_NAME_HEALTH_REGENERATION",
-            "text": "Organics Research Facility"
+            "text": "Struttura Ricerca Organica"
           },
           {
             "uid": "BUFF_BASE_NAME_INFANTRY_DAMAGE",
-            "text": "Heavy Munitions Plant"
+            "text": "Impianto Munizioni Pesanti"
           },
           {
             "uid": "BUFF_BASE_NAME_LEVEL",
-            "text": "{0}\nLevel {1}"
+            "text": "{0}\nLivello {1}"
           },
           {
             "uid": "BUFF_BASE_NAME_MAX_HEALTH",
-            "text": "Mining Complex"
+            "text": "Complesso Minerario"
           },
           {
             "uid": "BUFF_BASE_NAME_SHIELD_REGENERATION",
-            "text": "Defense Grid Generator"
+            "text": "Generatore Griglia di Difesa"
           },
           {
             "uid": "BUFF_BASE_NAME_SPECIAL_ATTACK_DAMAGE",
-            "text": "Starship Weapons Depot"
+            "text": "Magazzino Armamenti Astronavi"
           },
           {
             "uid": "BUFF_BASE_NAME_VEHICLE_DAMAGE",
-            "text": "Experimental Weapons Factory"
+            "text": "Fabbrica Armi Sperimentali"
           },
           {
             "uid": "BUFF_BASE_OWNERSHIP_OPPONENT",
-            "text": "Opponent Squad Advantage: {0}"
+            "text": "Vantaggio Squadra avversaria: {0}"
           },
           {
             "uid": "BUFF_BASE_OWNERSHIP_PLAYER",
-            "text": "Your Squad Advantage: {0}"
+            "text": "Vantaggio della tua Squadra: {0}"
           },
           {
             "uid": "BUFF_BASE_PRODUCES",
-            "text": "Advantage Provides:"
+            "text": "Il vantaggio offre:"
           },
           {
             "uid": "BUFF_BASE_UNOWNED_FACTION_NAME",
-            "text": "Smuggler"
+            "text": "Contrabbandiere"
           },
           {
             "uid": "BUFF_DESC_HEALTH_REGENERATION",
-            "text": "[F2D62F]Defense:[-] Non-hero infantry regenerate health."
+            "text": "[F2D62F]Difesa:[-] Fanteria non eroe rigenera salute."
           },
           {
             "uid": "BUFF_DESC_INFANTRY_DAMAGE",
-            "text": "[F2D62F]Attack:[-] Non-hero infantry deal increased damage."
+            "text": "[F2D62F]Attacco:[-] Fanteria non eroe infligge danni aggiuntivi."
           },
           {
             "uid": "BUFF_DESC_MAX_HEALTH",
-            "text": "[F2D62F]Defense:[-] Defensive Outpost walls and HQ have increased hitpoints."
+            "text": "[F2D62F]Difesa:[-] Muri e QG dell'avamposto difensivo hanno HP aumentati."
           },
           {
             "uid": "BUFF_DESC_SHIELD_REGENERATION",
-            "text": "[F2D62F]Defense:[-] Defensive Outpost Shield Generators and Droidekas have regenerative shields."
+            "text": "[F2D62F]Difesa:[-] Generatori di Scudo e Droideka dell'avamposto difensivo hanno scudi rigeneranti."
           },
           {
             "uid": "BUFF_DESC_SPECIAL_ATTACK_DAMAGE",
-            "text": "[F2D62F]Attack:[-] Starfighters deal increased damage."
+            "text": "[F2D62F]Attacco:[-] Caccia stellari infliggono danni aggiuntivi."
           },
           {
             "uid": "BUFF_DESC_VEHICLE_DAMAGE",
-            "text": "[F2D62F]Attack:[-] Non-hero vehicles deal increased damage."
+            "text": "[F2D62F]Attacco:[-] Veicoli non eroe infliggono danni aggiuntivi."
           },
           {
             "uid": "BUFF_NAME_HEALTH_REGENERATION",
-            "text": "Bacta Packs"
+            "text": "Kit Bacta"
           },
           {
             "uid": "BUFF_NAME_INFANTRY_DAMAGE",
-            "text": "Thermal Rounds"
+            "text": "Proiettili Termici"
           },
           {
             "uid": "BUFF_NAME_MAX_HEALTH",
-            "text": "Durasteel Plating"
+            "text": "Armatura in Durasteel"
           },
           {
             "uid": "BUFF_NAME_SHIELD_REGENERATION",
-            "text": "Adaptive Shields"
+            "text": "Scudi Adattivi"
           },
           {
             "uid": "BUFF_NAME_SPECIAL_ATTACK_DAMAGE",
-            "text": "Photon Bombs"
+            "text": "Bombe Fotoniche"
           },
           {
             "uid": "BUFF_NAME_VEHICLE_DAMAGE",
-            "text": "Ion Shells"
+            "text": "Gusci Ionici"
           },
           {
             "uid": "BUILDING_HITPOINTS",
-            "text": "Hitpoints:"
+            "text": "HP:"
           },
           {
             "uid": "BUILDING_INFO",
-            "text": "{0} - Level {1}"
+            "text": "{0} - Livello {1}"
           },
           {
             "uid": "BUILDING_INFO_PRESTIGE_FORMAT",
@@ -581,95 +581,95 @@
           },
           {
             "uid": "BUILDING_MAX",
-            "text": "Maximum built"
+            "text": "Massimo costruito"
           },
           {
             "uid": "BUILDING_REPUTATION",
-            "text": "Reputation capacity:"
+            "text": "Capacità reputazione:"
           },
           {
             "uid": "BUILDING_REQUIREMENT",
-            "text": "Level {0} {1} Required"
+            "text": "Livello {0} {1} richiesto"
           },
           {
             "uid": "BUILDING_REQUIREMENT_PRESTIGE_FORMAT",
-            "text": "{0} {1} Required"
+            "text": "{0} {1} richiesto"
           },
           {
             "uid": "BUILDING_UPGRADE",
-            "text": "{0} - Upgrade to Level {1}?"
+            "text": "{0} - Potenzia a livello {1}?"
           },
           {
             "uid": "BUILDING_UPGRADE_ALL_WALLS",
-            "text": "All Level {0} Walls ({1})"
+            "text": "Tutti i muri di livello {0} ({1})"
           },
           {
             "uid": "BUILDING_UPGRADE_INSTANT",
-            "text": "Instant"
+            "text": "Istantaneo"
           },
           {
             "uid": "BUILDING_UPGRADE_PRESTIGE_FORMAT",
-            "text": "{0} - Upgrade to {1}?"
+            "text": "{0} - Potenzia a {1}?"
           },
           {
             "uid": "BUILDING_UPGRADE_REQUIREMENT",
-            "text": "Upgrade {0} to build more"
+            "text": "Potenzia {0} per costruire di più"
           },
           {
             "uid": "BUILDING_UPGRADE_SINGLE_WALL",
-            "text": "Selected Wall"
+            "text": "Muro selezionato"
           },
           {
             "uid": "BUILD_MORE_CONTRABAND_STORAGE",
-            "text": "Build more Safehouses to increase Contraband storage"
+            "text": "Costruisci più Case Sicure per aumentare lo stoccaggio di Contrabbando"
           },
           {
             "uid": "BUILD_MORE_CREDIT_STORAGE",
-            "text": "Build more Credit Vaults to increase Credit storage"
+            "text": "Costruisci più Caveau di Crediti per aumentare lo stoccaggio di Crediti"
           },
           {
             "uid": "BUILD_MORE_MATERIAL_STORAGE",
-            "text": "Build more Alloy Depots to increase Alloy storage"
+            "text": "Costruisci più Depositi di Lega per aumentare lo stoccaggio di Lega"
           },
           {
             "uid": "BUTTON_ACCEPT",
-            "text": "Accept"
+            "text": "Accetta"
           },
           {
             "uid": "BUTTON_BATTLE_LOG_ATTACK",
-            "text": "Attack"
+            "text": "Attacca"
           },
           {
             "uid": "BUTTON_DECLINE",
-            "text": "Decline"
+            "text": "Rifiuta"
           },
           {
             "uid": "BUTTON_DONATE",
-            "text": "Donate"
+            "text": "Dona"
           },
           {
             "uid": "BUTTON_DONE",
-            "text": "Done"
+            "text": "Fatto"
           },
           {
             "uid": "BUTTON_MISSION_ATTACK",
-            "text": "Attack"
+            "text": "Attacca"
           },
           {
             "uid": "BUTTON_MISSION_COLLECT",
-            "text": "Collect"
+            "text": "Raccogli"
           },
           {
             "uid": "BUTTON_MISSION_DEFEND",
-            "text": "Defend"
+            "text": "Difendi"
           },
           {
             "uid": "BUTTON_MISSION_EVENT",
-            "text": "Begin"
+            "text": "Inizia"
           },
           {
             "uid": "BUTTON_MISSION_OWN",
-            "text": "Build"
+            "text": "Costruisci"
           },
           {
             "uid": "BUTTON_REPLAY",
@@ -677,7 +677,7 @@
           },
           {
             "uid": "BUTTON_SEND",
-            "text": "Send"
+            "text": "Invia"
           },
           {
             "uid": "CALL_SIGN_CONFIRMATION_DESCRIPTION",
