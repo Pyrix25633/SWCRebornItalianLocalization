@@ -681,175 +681,175 @@
           },
           {
             "uid": "CALL_SIGN_CONFIRMATION_DESCRIPTION",
-            "text": "After you choose a call sign, it can not be changed.\nDo you want to set your call sign to {0}?"
+            "text": "Dopo aver scelto il tuo nome utente, non potrai modificarlo.\nVuoi impostare {0} come nome utente?"
           },
           {
             "uid": "CALL_SIGN_CONFIRMATION_TITLE",
-            "text": "Confirm your call sign?"
+            "text": "Confermi il tuo nome utente?"
           },
           {
             "uid": "CALL_SIGN_DESCRIPTION",
-            "text": "This is how other players will identify you"
+            "text": "Sarà il nome con il quale ti vedranno gli altri giocatori"
           },
           {
             "uid": "CALL_SIGN_ERROR_INVALID",
-            "text": "Sorry, that name is invalid!"
+            "text": "Spiacente, quel nome non è valido!"
           },
           {
             "uid": "CALL_SIGN_ERROR_TOO_SHORT",
-            "text": "Your name must be at least {0} characters long!"
+            "text": "Il tuo nome deve contenera almeno {0} caratteri!"
           },
           {
             "uid": "CALL_SIGN_TITLE",
-            "text": "CHOOSE YOUR CALL SIGN"
+            "text": "SCEGLI IL TUO NOME UTENTE"
           },
           {
             "uid": "CALL_SIGN_TITLE_EMPIRE",
-            "text": "Choose Your Empire Call Sign!"
+            "text": "Scegli il tuo nome utente imperiale!"
           },
           {
             "uid": "CALL_SIGN_TITLE_REBEL",
-            "text": "Choose Your Rebel Call Sign!"
+            "text": "Scegli il tuo nome utente ribelle!"
           },
           {
             "uid": "CALL_SIGN_TYPE_HERE",
-            "text": "Type here..."
+            "text": "Scrivi qui..."
           },
           {
             "uid": "CAMPAIGN_ALLSTARS_COMPLETE",
-            "text": "All stars earned! Not bad!"
+            "text": "Hai preso tutte le stelle! Niente male!"
           },
           {
             "uid": "CAMPAIGN_BEGINS_IN",
-            "text": "Begins in {0}"
+            "text": "Inizia in {0}"
           },
           {
             "uid": "CAMPAIGN_CHAPTER_COMPLETE",
-            "text": "Earn three stars in every mission to get the Chapter Mastery reward!"
+            "text": "Prendi tre stelle in tutte le missioni per avere il premio Maestria Capitolo!"
           },
           {
             "uid": "CAMPAIGN_CONFIRM_MISSING",
-            "text": "Are you sure you want to purchase this?"
+            "text": "Sei sicuro di voler comprare questo?"
           },
           {
             "uid": "CAMPAIGN_CONFIRM_SPEND",
-            "text": "Buy {0} for {1} points?"
+            "text": "Comprare {0} per {1} punti?"
           },
           {
             "uid": "CAMPAIGN_ENDED",
-            "text": "Ended"
+            "text": "Terminato"
           },
           {
             "uid": "CAMPAIGN_ENDS_IN",
-            "text": "Ends in {0}"
+            "text": "Termina in {0}"
           },
           {
             "uid": "CAMPAIGN_INSUFFICIENT_FUNDS",
-            "text": "You don't have enough Event Points to purchase this."
+            "text": "Non hai abbastanza Punti Evento per comprare questo."
           },
           {
             "uid": "CAMPAIGN_MAX_REACHED",
-            "text": "Max Quantity Reached"
+            "text": "Quantità massima raggiunta"
           },
           {
             "uid": "CAMPAIGN_POINTS",
-            "text": "{0} Event Points"
+            "text": "{0} Punti Evento"
           },
           {
             "uid": "CAMPAIGN_POINTS_TO_SPEND",
-            "text": "You have {0} Event Points to spend"
+            "text": "Hai {0} Punti Evento da spendere"
           },
           {
             "uid": "CAMPAIGN_REWARD_REQUIRED",
-            "text": "Campaign Reward Required"
+            "text": "Premio Campagna richiesto"
           },
           {
             "uid": "CANCEL",
-            "text": "Cancel"
+            "text": "Annulla"
           },
           {
             "uid": "CANCEL_CRATE_PURCHASE",
-            "text": "Cancel"
+            "text": "Annulla"
           },
           {
             "uid": "CANCEL_REPAIR_MESSAGE",
-            "text": "Do you really want to cancel the action? You will lose repair progress."
+            "text": "Vuoi veramente annullare l'azione? Perderai il progresso della riparazione."
           },
           {
             "uid": "CANCEL_REPAIR_TITLE",
-            "text": "Cancel {0} repair?"
+            "text": "Annullare {0} riparazione?"
           },
           {
             "uid": "CANCEL_UPGRADE_MESSAGE",
-            "text": "Do you really want to cancel the action?\nOnly 50% of the cost will be refunded."
+            "text": "Vuoi veramente annullare l'azione?\nSolo il 50% del costo sarà rimborsato."
           },
           {
             "uid": "CANCEL_UPGRADE_TITLE",
-            "text": "Cancel {0} upgrade?"
+            "text": "Annullare {0} potenziamenti?"
           },
           {
             "uid": "CANNOT_DEDUCT_NEGATIVE_AMOUNTS",
-            "text": "You do not have enough of the troops selected to donate them."
+            "text": "Non hai abbastanza delle truppe selezionare per donarle."
           },
           {
             "uid": "CANNOT_DEPLOY_MULTIPLE_HEROES",
-            "text": "You've already deployed a hero in this battle"
+            "text": "Hai già dispiegato un eroe in questa battaglia"
           },
           {
             "uid": "CANNOT_DEPLOY_THIS_HERO",
-            "text": "You've already deployed this hero"
+            "text": "Hai già dispiegato questo eroe"
           },
           {
             "uid": "CANTINA_CAPACITY",
-            "text": "Cantina Capacity: {0} / {1}"
+            "text": "Capacità Cantina: {0} / {1}"
           },
           {
             "uid": "CANTINA_EMPTY",
-            "text": "Cantina Empty"
+            "text": "Cantina vuota"
           },
           {
             "uid": "CANTINA_FULL",
-            "text": "Cantina Full"
+            "text": "Cantina piena"
           },
           {
             "uid": "CANT_COLLECT_REWARD",
-            "text": "You do not have enough storage to fit your reward! Please upgrade your storage."
+            "text": "Non hai abbastanza spazio per far stare il tuo premio! Per favore potenzia il tuo stoccaggio."
           },
           {
             "uid": "CANT_REMOVE_MEMBER_IN_WAR",
-            "text": "You cannot remove a Squad member while in Squad War matchmaking or a Squad War."
+            "text": "Non puoi rimuovere un membro della Squadra durante la Guerra Squadre."
           },
           {
             "uid": "CAN_ONLY_DONATE_TROOPS",
-            "text": "Some of the selected troops were invalid."
+            "text": "Alcune delle truppe selezionate non erano valide."
           },
           {
             "uid": "CAPACITY",
-            "text": "Capacity: {0}/{1}"
+            "text": "Capacità: {0}/{1}"
           },
           {
             "uid": "CHANGE_TURRET",
-            "text": "Select new turret type"
+            "text": "Seleziona il nuovo tipo di torretta"
           },
           {
             "uid": "CHANGE_TURRET_TO",
-            "text": "Change to {0}?"
+            "text": "Cambiare in {0}?"
           },
           {
             "uid": "CHAPTER_NUMBER",
-            "text": "Chapter {0}"
+            "text": "Capitolo {0}"
           },
           {
             "uid": "CHOOSE_FACTION_CHOOSE_BUTTON",
-            "text": "CHOOSE"
+            "text": "SCEGLI"
           },
           {
             "uid": "CHOOSE_FACTION_TITLE",
-            "text": "CHOOSE YOUR ALLEGIANCE"
+            "text": "SCEGLI LA TUA FAZIONE"
           },
           {
             "uid": "CLEARABLE_FOUND",
-            "text": "You found {0} {1} in the {2}!"
+            "text": "Hai trovato {0} {1} nel {2}!"
           },
           {
             "uid": "CLEARABLE_INFO",
@@ -857,67 +857,67 @@
           },
           {
             "uid": "COMING_SOON",
-            "text": "This feature is coming soon!"
+            "text": "Questa feature NON sarà aggiunta a breve!"
           },
           {
             "uid": "CONFIRM_END_BATTLE",
-            "text": "Are you sure you want to end the battle?"
+            "text": "Sei sicuro di voler terminare questa battaglia?"
           },
           {
             "uid": "CONFLICT_ATTACK_BONUS_ENDS_IN_STRING",
-            "text": "Bonus Ends in {0}"
+            "text": "Il bonus termina tra {0}"
           },
           {
             "uid": "CONFLICT_ATTACK_BONUS_STRING",
-            "text": "Per Victory Bonus:"
+            "text": "Bonus per vittoria:"
           },
           {
             "uid": "CONFLICT_BONUS_EXPLAIN",
-            "text": "Earn these rewards with every victory!"
+            "text": "Guadagna questi premi ad ogni vittoria!"
           },
           {
             "uid": "CONFLICT_CURRENT_PERCENTILE",
-            "text": "Current Rank: Top {0}%"
+            "text": "Rank attuale: Top {0}%"
           },
           {
             "uid": "CONFLICT_CURRENT_TIER_STRING",
-            "text": "Current League"
+            "text": "League attuale"
           },
           {
             "uid": "CONFLICT_DESC_NOT_PLAYED",
-            "text": "Conflict started, attack any rival by tapping Find a Match above"
+            "text": "Conflitto iniziato, attacca qualsiasi rivale premendo Trova un Match sopra"
           },
           {
             "uid": "CONFLICT_DESC_NOT_PLAYED_LOCKED",
-            "text": "Unlock this world to join the Conflict!"
+            "text": "Sblocca questo mondo per unirti al conflitto!"
           },
           {
             "uid": "CONFLICT_DESC_NOT_PLAYED_RELOCATE",
-            "text": "Relocate to this world to join the Conflict!"
+            "text": "Trasferisciti in questo mondo per unirti al conflitto"
           },
           {
             "uid": "CONFLICT_DESC_ON",
-            "text": "After the Conflict, bonuses per victory are based on your League ranking"
+            "text": "Dopo il Conflitto, i bonus per vittoria sono basati sul tuo rank"
           },
           {
             "uid": "CONFLICT_DESC_POST",
-            "text": "Defeat rivals on any world to earn Victory Bonuses"
+            "text": "Sconfiggi rivali su qualsiasi mondo per guadagnare Bonus Vittoria"
           },
           {
             "uid": "CONFLICT_DESC_PRE",
-            "text": "When conflict begins, attack any rival by tapping Find a Match above"
+            "text": "Quando il conflitto inizia, attacca qualsiasi rivale premendo Trova un Match sopra"
           },
           {
             "uid": "CONFLICT_DESC_PRE_LOCKED",
-            "text": "Unlock this world to join the upcoming Conflict!"
+            "text": "Sblocca questo mondo per unirti al conflitto in arrivo!"
           },
           {
             "uid": "CONFLICT_DESC_PRE_RELOCATE",
-            "text": "Relocate to this world to prepare for the upcoming Conflict!"
+            "text": "Trasferisciti in questo mondo per unirti al conflitto in arrivo!"
           },
           {
             "uid": "CONFLICT_DIRECTIONS",
-            "text": "Attack any rival by tapping Find a Match above. Win rewards based on your league!"
+            "text": "Attacca qualsiasi rivale premendo Trova un Match sopra. Vinci premi in base al tuo rank!"
           },
           {
             "uid": "CONFLICT_DIVISIONSMALL_0",
@@ -941,15 +941,15 @@
           },
           {
             "uid": "CONFLICT_DIVISION_I",
-            "text": "Division I"
+            "text": "Divisione I"
           },
           {
             "uid": "CONFLICT_DIVISION_II",
-            "text": "Division II"
+            "text": "Divisione II"
           },
           {
             "uid": "CONFLICT_DIVISION_III",
-            "text": "Division III"
+            "text": "Divisione III"
           },
           {
             "uid": "CONFLICT_ENDED",
@@ -957,47 +957,47 @@
           },
           {
             "uid": "CONFLICT_ENDED_DIALOG_TITLE",
-            "text": "Conflict has Ended"
+            "text": "Il conflitto è terminato"
           },
           {
             "uid": "CONFLICT_ENDED_DIALOG_TITLE_WITH_NAME",
-            "text": "Conflict Ended: {0}"
+            "text": "Conflitto terminato: {0}"
           },
           {
             "uid": "CONFLICT_END_POPUP_TITLE",
-            "text": "Conflict on {0} has Ended"
+            "text": "Il conflitto su {0} è terminato"
           },
           {
             "uid": "CONFLICT_END_PRIZE",
-            "text": "Conflict Prize"
+            "text": "Premio Conflitto"
           },
           {
             "uid": "CONFLICT_FINAL_PERCENTILE",
-            "text": "Final Rank: Top {0}%"
+            "text": "Rank finale: Top {0}%"
           },
           {
             "uid": "CONFLICT_FINAL_TIER_STRING",
-            "text": "Final League"
+            "text": "League finale"
           },
           {
             "uid": "CONFLICT_FIND_ME_FAIL_MESSAGE",
-            "text": "Attack rivals to earn {0} Conflict Medals!"
+            "text": "Attacca i rivali per guadagnare {0} Medaglie Conflitto!"
           },
           {
             "uid": "CONFLICT_GALMEDALS_ATTACK_NOW",
-            "text": "Join in the Conflict!"
+            "text": "Unisciti al Conflitto!"
           },
           {
             "uid": "CONFLICT_GALMEDALS_ENDED",
-            "text": "Conflict Ended"
+            "text": "Conflitto terminato"
           },
           {
             "uid": "CONFLICT_GAL_ATTACK_NOW",
-            "text": "{0} - Join in the Conflict!"
+            "text": "{0} - Unisciti al Conflitto!"
           },
           {
             "uid": "CONFLICT_GAL_ENDED",
-            "text": "{0} - Conflict Ended"
+            "text": "{0} - Conflitto terminato"
           },
           {
             "uid": "CONFLICT_GAL_TOP",
@@ -1005,7 +1005,7 @@
           },
           {
             "uid": "CONFLICT_IN_PROGRESS_TIER_REWARD",
-            "text": "{0} Reward"
+            "text": "{0} Ricompensa"
           },
           {
             "uid": "CONFLICT_LEAGUE_AND_DIVISION",
@@ -1013,15 +1013,15 @@
           },
           {
             "uid": "CONFLICT_MULTIPLIER",
-            "text": "{0}x Bonus!"
+            "text": "Bonus {0}x!"
           },
           {
             "uid": "CONFLICT_NEWSPAPER_DESC",
-            "text": "Earn points to purchase special rewards and unlock the new unit before the event ends!"
+            "text": "Guadagna punti per comprare ricompense speciali e sbloccare la nuova unità prima che l'evento termini!"
           },
           {
             "uid": "CONFLICT_NEXT_LEAGUE",
-            "text": "Next League"
+            "text": "Prossima League"
           },
           {
             "uid": "CONFLICT_NOT_PLAYED_TITLE_STRING",
