@@ -1025,19 +1025,19 @@
           },
           {
             "uid": "CONFLICT_NOT_PLAYED_TITLE_STRING",
-            "text": "Not Played"
+            "text": "Non giocato"
           },
           {
             "uid": "CONFLICT_OVER_YOU_MISSED_MESSAGE",
-            "text": "Conflict Not Played"
+            "text": "Conflitto non giocato"
           },
           {
             "uid": "CONFLICT_POINTS_CALCULATING",
-            "text": "Calculating Conflict Rating..."
+            "text": "Calcolo valutazione conflitto..."
           },
           {
             "uid": "CONFLICT_POTENTIAL_BONUS_NEXT",
-            "text": "Reward Per Victory"
+            "text": "Ricompensa per vittoria"
           },
           {
             "uid": "CONFLICT_POTENTIAL_BONUS_ON",
@@ -1045,11 +1045,11 @@
           },
           {
             "uid": "CONFLICT_POTENTIAL_BONUS_PRE",
-            "text": "Reward Per Victory"
+            "text": "Ricompensa per vittoria"
           },
           {
             "uid": "CONFLICT_PRIZE",
-            "text": "Rewards"
+            "text": "Ricompense"
           },
           {
             "uid": "CONFLICT_PRIZE_CRATE",
@@ -1061,23 +1061,23 @@
           },
           {
             "uid": "CONFLICT_PRIZE_GUARANTEED",
-            "text": "Guaranteed"
+            "text": "Garantito"
           },
           {
             "uid": "CONFLICT_PRIZE_UNLOCK_UNIT_LEVEL",
-            "text": "Unlocks Level {0} {1}"
+            "text": "Sblocca livello {0} {1}"
           },
           {
             "uid": "CONFLICT_PROMOFLAG",
-            "text": "{0}x Credits!"
+            "text": "Crediti {0}x!"
           },
           {
             "uid": "CONFLICT_RATING_DELTA",
-            "text": "Conflict Rating: {0}"
+            "text": "Valutazione conflitto: {0}"
           },
           {
             "uid": "CONFLICT_RESULTS_TITLE_STRING",
-            "text": "Conflict Results"
+            "text": "Risultati conflitto"
           },
           {
             "uid": "CONFLICT_REWARD_PER_VICTORY",
@@ -1085,47 +1085,47 @@
           },
           {
             "uid": "CONFLICT_REWARD_REQUIRED",
-            "text": "Conflict Reward Required"
+            "text": "Ricompensa conflitto richiesta"
           },
           {
             "uid": "CONFLICT_STATUS_TITLE",
-            "text": "Conflict Status"
+            "text": "Stato conflitto"
           },
           {
             "uid": "CONFLICT_STORE",
-            "text": "Event Store"
+            "text": "Store evento"
           },
           {
             "uid": "CONFLICT_STORE_POINTS_AT_END",
-            "text": "Event Points will be given at the end of the tournament"
+            "text": "I Punti Evento saranno assegnati alla fine del torneo"
           },
           {
             "uid": "CONFLICT_TIERS",
-            "text": "Conflict Leagues"
+            "text": "League conflitto"
           },
           {
             "uid": "CONFLICT_TIERS_DESCRIPTION",
-            "text": "Win battles against rival players to climb the leagues. At the end of the Conflict, players in higher leagues earn more [F2D62F]bonus loot per victory[-] for the reward period."
+            "text": "Vinci battaglie contro i rivali per scalare le League. Alla fine del Conflitto, i giocatori nelle league più alte guadagnano più [F2D62F]bottini bonus per vittoria[-] nel periodo delle ricompense."
           },
           {
             "uid": "CONFLICT_TIERS_DESCRIPTION_END",
-            "text": "Once a Conflict has ended, the Victory Bonus period begins"
+            "text": "Una volta terminato il Conflitto, inizia il periodo dei Bonus Vittoria"
           },
           {
             "uid": "CONFLICT_TIERS_INFO_1",
-            "text": "Attack a Rival"
+            "text": "Attacca un Rivale"
           },
           {
             "uid": "CONFLICT_TIERS_INFO_2",
-            "text": "Win the Battle"
+            "text": "Vinci la Battaglia"
           },
           {
             "uid": "CONFLICT_TIERS_INFO_3",
-            "text": "Get Bonus Loot"
+            "text": "Ottieni Bottini Bonus"
           },
           {
             "uid": "CONFLICT_TIERS_WITH_NAME",
-            "text": "Conflict Leagues: {0}"
+            "text": "League conflitto: {0}"
           },
           {
             "uid": "CONFLICT_TIER_1",
@@ -1141,15 +1141,15 @@
           },
           {
             "uid": "CONFLICT_TIER_4",
-            "text": "Obsidian"
+            "text": "Ossidiana"
           },
           {
             "uid": "CONFLICT_TIER_5",
-            "text": "Ultra Chrome"
+            "text": "Cromo Ultra"
           },
           {
             "uid": "CONFLICT_TIER_BONUS",
-            "text": "Conflict Victory Bonus"
+            "text": "Bonus Vittoria Conflitto"
           },
           {
             "uid": "CONFLICT_TIER_CHANGE_PERCENTILE",
@@ -1157,15 +1157,15 @@
           },
           {
             "uid": "CONFLICT_TIER_CHANGE_TITLE",
-            "text": "You've moved up!"
+            "text": "Hai fatto un passo avanti!"
           },
           {
             "uid": "CONFLICT_TIER_LOADING",
-            "text": "Loading League..."
+            "text": "Caricamento League..."
           },
           {
             "uid": "CONFLICT_TIER_NEW",
-            "text": "Your New Ranking"
+            "text": "Il tuo nuovo Rank"
           },
           {
             "uid": "CONFLICT_TIER_PERCENTILE",
@@ -1173,87 +1173,87 @@
           },
           {
             "uid": "CONFLICT_TIER_REQ_ANY",
-            "text": "Attack any player"
+            "text": "Attacca qualsiasi giocatore"
           },
           {
             "uid": "CONFLICT_TIER_REQ_PERCENTAGE",
-            "text": "Top {0}% Ranking"
+            "text": "Rank Top {0}%"
           },
           {
             "uid": "CONFLICT_TIER_REWARDS_CURRENT_TITLE",
-            "text": "Current Guaranteed Rewards"
+            "text": "Ricompense garantite attuali"
           },
           {
             "uid": "CONFLICT_TIER_REWARDS_TITLE",
-            "text": "Guaranteed Rewards"
+            "text": "Ricompense garantite"
           },
           {
             "uid": "CONFLICT_TOP_LEAGUE",
-            "text": "Top League"
+            "text": "League massima"
           },
           {
             "uid": "CONFLICT_TOP_REWARD",
-            "text": "Top Prize"
+            "text": "Premio principale"
           },
           {
             "uid": "CONFLICT_VIEW_LEADERS",
-            "text": "View Leaders"
+            "text": "Vedi Leader"
           },
           {
             "uid": "CONFLICT_YOUR_LEAGUE",
-            "text": "Your League"
+            "text": "La tua League"
           },
           {
             "uid": "CONNECT_FB_DESC",
-            "text": "Log in with Facebook to find squads your friends are in."
+            "text": "Accedi con Facebook per trovare squadre in cui ci sono i tuoi amici."
           },
           {
             "uid": "CONNECT_FB_FACTION_DESC",
-            "text": "Log in to Facebook to see who your friends are aligned with."
+            "text": "Accedi con Facebook per vedere con chi sono allineati i tuoi amici."
           },
           {
             "uid": "CONNECT_FB_INCENTIVE_DESC",
-            "text": "Log in with Facebook to find squads with your friends and get {0} Crystals (once per base)"
+            "text": "Accedi con Facebook per trovare squadre con i tuoi amici ed ottenere {0} Cristalli (ona volta per base)"
           },
           {
             "uid": "CONNECT_FB_SETTINGS_DESC",
-            "text": "Log in to save your progress and play with multiple devices."
+            "text": "Accedi per salvare i tuoi progressi e giocare su più dispositivi."
           },
           {
             "uid": "CONSTRUCTION_CAPACITY",
-            "text": "Construction capacity:"
+            "text": "Capacità di costruzione:"
           },
           {
             "uid": "CONTINUE",
-            "text": "Continue"
+            "text": "Continua"
           },
           {
             "uid": "CONTRABAND",
-            "text": "Contraband"
+            "text": "Contrabbando"
           },
           {
             "uid": "CRATE_EXPIRATION_WARNING_TOAST_DESC",
-            "text": "Go to HQ Inventory to open crate"
+            "text": "Vai al tuo QG per aprire la cassa"
           },
           {
             "uid": "CRATE_EXPIRATION_WARNING_TOAST_TITLE",
-            "text": "Supply crate expires soon!"
+            "text": "La cassa rifornimenti scade presto!"
           },
           {
             "uid": "CRATE_FLYOUT_DETAIL_TITLE_CONFLICTS_ONLY",
-            "text": "[c][FFC25B]Conflicts Only[-][/c]"
+            "text": "[c][FFC25B]Solo Conflitti[-][/c]"
           },
           {
             "uid": "CRATE_FLYOUT_DETAIL_TITLE_EVENT_ONLY",
-            "text": "[c][C8E8FF]Event Only[-][/c]"
+            "text": "[c][C8E8FF]Solo Eventi[-][/c]"
           },
           {
             "uid": "CRATE_FLYOUT_DETAIL_TITLE_FEATURED",
-            "text": "Possible"
+            "text": "Possibile"
           },
           {
             "uid": "CRATE_FLYOUT_LEI_EXPIRATION_TIMER",
-            "text": "Available for {0}"
+            "text": "Disponibile per {0}"
           },
           {
             "uid": "CRATE_FLYOUT_LIST_TITLE",
