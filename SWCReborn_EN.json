@@ -265,7 +265,7 @@
           },
           {
             "uid": "ALL_STARSHIPS",
-            "text": "Tutte le astronavi:"
+            "text": "Tutte le navi stellari:"
           },
           {
             "uid": "ALL_TROOPS",
@@ -341,7 +341,7 @@
           },
           {
             "uid": "ARMORY_CAPACITY",
-            "text": "Capacità equipaggio dopo l'attivazione: {0}/{1}"
+            "text": "Capacità equipaggiamento dopo l'attivazione: {0}/{1}"
           },
           {
             "uid": "ARMORY_CTA",
@@ -1257,35 +1257,35 @@
           },
           {
             "uid": "CRATE_FLYOUT_LIST_TITLE",
-            "text": "Reward Types"
+            "text": "Tipi Ricompense"
           },
           {
             "uid": "CRATE_FLYOUT_OPEN_CTA",
-            "text": "Open"
+            "text": "Apri"
           },
           {
             "uid": "CRATE_FLYOUT_REWARD_COUNT",
-            "text": "Contains {0} Rewards"
+            "text": "Contiene {0} Ricompense"
           },
           {
             "uid": "CRATE_FLYOUT_STORE_OPEN_CTA",
-            "text": "Instant Open"
+            "text": "Apertura istantanea"
           },
           {
             "uid": "CRATE_FREE",
-            "text": "FREE"
+            "text": "GRATIS"
           },
           {
             "uid": "CRATE_INVENTORY_CRATE_EXPIRATION_TIMER",
-            "text": "Expires in: {0}"
+            "text": "Scade in: {0}"
           },
           {
             "uid": "CRATE_INVENTORY_CRATE_NEW_BADGE",
-            "text": "NEW"
+            "text": "Nuovo"
           },
           {
             "uid": "CRATE_INVENTORY_CRATE_NO_EXPIRATION_TIMER",
-            "text": "No Expiration"
+            "text": "Nessuna scadenza"
           },
           {
             "uid": "CRATE_INVENTORY_CRATE_TITLE",
@@ -1293,31 +1293,31 @@
           },
           {
             "uid": "CRATE_INVENTORY_TO_STORE_DESC",
-            "text": "Go To Store"
+            "text": "Vai allo Store"
           },
           {
             "uid": "CRATE_INVENTORY_TO_STORE_TITLE",
-            "text": "Get Supply Crates Instantly!"
+            "text": "Ottieni subito Casse Rifornimenti!"
           },
           {
             "uid": "CRATE_ITEM_TYPE_EQP",
-            "text": "Equipment"
+            "text": "Equipaggiamento"
           },
           {
             "uid": "CRATE_ITEM_TYPE_SAMPLE",
-            "text": "Samples"
+            "text": "Campioni"
           },
           {
             "uid": "CRATE_ITEM_TYPE_UNIT",
-            "text": "Unit"
+            "text": "Unità"
           },
           {
             "uid": "CRATE_OPEN_SEQUENCE_CTA_NEXT",
-            "text": "Next"
+            "text": "Prossimo"
           },
           {
             "uid": "CRATE_OPEN_SEQUENCE_CTA_OPEN",
-            "text": "Open"
+            "text": "Apri"
           },
           {
             "uid": "CRATE_OPEN_SEQUENCE_REWARD_COUNT",
@@ -1325,35 +1325,35 @@
           },
           {
             "uid": "CRATE_PRIZE_GUARANTEED_EQP",
-            "text": "Equipment"
+            "text": "Equipaggiamento"
           },
           {
             "uid": "CRATE_PRIZE_GUARANTEED_SAMPLE",
-            "text": "Unit Samples"
+            "text": "Unità campione"
           },
           {
             "uid": "CRATE_PRIZE_GUARANTEED_UNIT",
-            "text": "Unit"
+            "text": "Unità"
           },
           {
             "uid": "CRATE_REWARD_POPUP_CTA",
-            "text": "Go To Inventory"
+            "text": "Vai all'Inventario"
           },
           {
             "uid": "CRATE_REWARD_POPUP_DESC",
-            "text": "{0} has been delivered to your HQ Inventory"
+            "text": "{0} è stato consegnato nel tuo Inventario QG"
           },
           {
             "uid": "CRATE_REWARD_POPUP_PROGRESS_UPGRADE_SEQ1",
-            "text": "Upgrade Ready!"
+            "text": "Potenziamento pronto!"
           },
           {
             "uid": "CRATE_REWARD_POPUP_PROGRESS_UPGRADE_SEQ2",
-            "text": "in Research Center"
+            "text": "nel Centro Ricerca"
           },
           {
             "uid": "CRATE_REWARD_POPUP_TITLE",
-            "text": "Supply Crate Delivered"
+            "text": "Cassa Rifornimenti consegnata"
           },
           {
             "uid": "CRATE_STORE_LEI_EXPIRATION_TIMER",
@@ -1361,43 +1361,43 @@
           },
           {
             "uid": "CRAWL2_BODY",
-            "text": "The Rebels continue to\nstrike out at the dubious \nambitions of the Galactic \nEmpire, who march on, \nretaliating with seemingly \nlimitless forces.\n\nAs the conflict escalates, \nboth factions seek to\ngain the upper hand, vying\nfor strategic positioning \nin a treacherous game of \ngalactic cat and mouse…."
+            "text": "I Ribelli continuano a\ncolpire le dubbie\nambizioni dell'Impero \nGalattico, che continua a marciare, \nvendicandosi con forze \napparentemente illimitate.\n\nMentre il conflitto si intensifica, \nentrambe le fazioni cercano\ndi avere il sopravvento, \nin competizione per un posizionamento strategico \nin un gioco insidioso di \ngatto e topo galattico…."
           },
           {
             "uid": "CRAWL2_CHAPTER",
-            "text": "Chapter II"
+            "text": "Capitolo II"
           },
           {
             "uid": "CRAWL2_TITLE",
-            "text": "PLANETARY MANEUVERS"
+            "text": "MANOVRE PLANETARIE"
           },
           {
             "uid": "CREATE_CTA",
-            "text": "Create"
+            "text": "Crea"
           },
           {
             "uid": "CREATE_LEAVE_SQUAD_ALERT",
-            "text": "You are about to leave [F2D62F]{0}[-] and create a new squad"
+            "text": "Stai per lasciare [F2D62F]{0}[-] e creare una nuova squadra"
           },
           {
             "uid": "CREATE_SQUAD",
-            "text": "Create a Squad"
+            "text": "Crea una Squadra"
           },
           {
             "uid": "CREATE_SQUAD_CONFIRMATION",
-            "text": "Squad Created, you are now the leader of [F2D62F]{0}[-]."
+            "text": "Squadra creata, ora sei il leader di [F2D62F]{0}[-]."
           },
           {
             "uid": "CREDITS",
-            "text": "Credits"
+            "text": "Crediti"
           },
           {
             "uid": "CRYSTAL",
-            "text": "Crystal"
+            "text": "Cristallo"
           },
           {
             "uid": "CRYSTALS",
-            "text": "Crystals"
+            "text": "Cristalli"
           },
           {
             "uid": "CURRENCY_VALUE_NAME",
@@ -1405,31 +1405,31 @@
           },
           {
             "uid": "CURRENT_PLAYER_EJECTED",
-            "text": "You have been removed from the squad."
+            "text": "Sei stato rimosso dalla squadra."
           },
           {
             "uid": "DAMAGE",
-            "text": "Damage: {0}"
+            "text": "Danno: {0}"
           },
           {
             "uid": "DAMAGE_100",
-            "text": "100% Damage"
+            "text": "Danni 100%"
           },
           {
             "uid": "DAMAGE_50",
-            "text": "50% Damage"
+            "text": "Danni 50%"
           },
           {
             "uid": "DAMAGE_DPS",
-            "text": "Damage Per Second: {0}"
+            "text": "Danni al secondo: {0}"
           },
           {
             "uid": "DAMAGE_PERCENT",
-            "text": "{0}% Damage"
+            "text": "Danni {0}%"
           },
           {
             "uid": "DAMAGE_TYPE",
-            "text": "Damage Type:"
+            "text": "Tipo danni:"
           },
           {
             "uid": "DAMAGE_TYPE_SPLASH",
@@ -1441,155 +1441,155 @@
           },
           {
             "uid": "DAYS",
-            "text": "{0} days"
+            "text": "{0} giorni"
           },
           {
             "uid": "DAYS_HOURS",
-            "text": "{0}d {1}h"
+            "text": "{0}g {1}h"
           },
           {
             "uid": "DAY_AGO",
-            "text": "1d"
+            "text": "1g"
           },
           {
             "uid": "DEFAULT_BASE_NAME",
-            "text": "Enemy Base"
+            "text": "Base nemica"
           },
           {
             "uid": "DEFEAT",
-            "text": "Defeat!"
+            "text": "Sconfitta!"
           },
           {
             "uid": "DEFENDER_BUFFS",
-            "text": "Defender Advantages:"
+            "text": "Vantaggi difensore:"
           },
           {
             "uid": "DEFENSES_WON",
-            "text": "Defenses Won : {0}"
+            "text": "Difese vinte : {0}"
           },
           {
             "uid": "DEMOTE_SQUAD_MEMBER_ALERT",
-            "text": "Are you sure you want to demote {0} to {1} rank?"
+            "text": "Sei sicuro di voler degradare {0} a {1} grado?"
           },
           {
             "uid": "DEPLOY_DEFENSE_INSTRUCTIONS",
-            "text": "Tap to deploy a Starship Strike"
+            "text": "Premi per dispiegare un attacco di navi stellari"
           },
           {
             "uid": "DEPLOY_INSTRUCTIONS",
-            "text": "Tap or press and hold to deploy troops"
+            "text": "Premi o tieni premuto per dispiegare truppe"
           },
           {
             "uid": "DESTROY_HQ",
-            "text": "HQ Destroyed"
+            "text": "QG distrutto"
           },
           {
             "uid": "DESYNC_BANNED",
-            "text": "Sorry, you have been banned.  Please contact customer service at [url=https://zyngasupport.helpshift.com/a/star-wars-commander/?contact=1][00D4FFFF][u]Customer Service[/u][-][/url].\n\nYour player is {0}"
+            "text": "Spiacente, sei stato bandito.  Puoi contattare il supporto su [url=https://swcreborn.online][00D4FFFF][u]Supporto[/u][-][/url].\n\nIl tuo giocatore è {0}"
           },
           {
             "uid": "DESYNC_BATCH_MAX_RETRY",
-            "text": "Connection Error!\nUnable to connect to the server. Check your internet connection and reload the game."
+            "text": "Errore di connessione!\nImpossibile connettersi al server. Controlla la tua connessione Internet e riavvia il gioco."
           },
           {
             "uid": "DESYNC_COMMAND_MAX_RETRY",
-            "text": "Command Failed!\nThe server was unable to execute the command. Please reload and try again. If the problem continues please contact customer support."
+            "text": "Comando fallito!\nIl server non ha potuto eseguire il comando. Per favore ricarica e riprova. Se il problema persiste contatta il supporto."
           },
           {
             "uid": "DESYNC_CRITICAL_COMMAND_FAIL",
-            "text": "Command Failed!\nThe server was unable to execute the command. Please reload and try again. If the problem continues please contact customer support."
+            "text": "Comando fallito!\nIl server non ha potuto eseguire il comando. Per favore ricarica e riprova. Se il problema persiste contatta il supporto."
           },
           {
             "uid": "DESYNC_DUPLICATE_SESSION",
-            "text": "Session Closed. Duplicate session of Commander has begun on another device."
+            "text": "Sessione chiusa. Una sessione duplicata di Commander è stata avviata su un altro dispositivo."
           },
           {
             "uid": "DESYNC_RECEIPT_FAILED",
-            "text": "Purchase Failed!\nThe game was unable to complete your purchase. Please try your purchase again. If the problem continues please contact customer support."
+            "text": "Acquisto fallito!\nGli acquisti sono stati rimossi dal gioco!"
           },
           {
             "uid": "DESYNC_STATUS",
-            "text": "Status: {0}"
+            "text": "Stato: {0}"
           },
           {
             "uid": "DEVICE_NOT_SUPPORTED",
-            "text": "Your device may not be able to run this software. Press OK to continue."
+            "text": "Il tuo dispositivo potrebbe non supportare questo software. Premi OK per continuare."
           },
           {
             "uid": "DONATE_PANEL_LABEL",
-            "text": "Donate {0}"
+            "text": "Dona {0}"
           },
           {
             "uid": "DROID_HUT",
-            "text": "{0}/{1} Available"
+            "text": "{0}/{1} disponibili"
           },
           {
             "uid": "Demotion_SQUAD_NOTIF",
-            "text": "{0} has been demoted to {1}"
+            "text": "{0} è stato degradato a {1}"
           },
           {
             "uid": "EDIT_SQUAD",
-            "text": "Edit Squad"
+            "text": "Modifica Squadra"
           },
           {
             "uid": "EDIT_SQUAD_CONFIRMATION",
-            "text": "Squad Edited, you have altered the squad record for [F2D62F]{0}[-]."
+            "text": "Squadra modificata, hai modificato i dati per [F2D62F]{0}[-]."
           },
           {
             "uid": "ENDS_IN",
-            "text": "Ends in {0}"
+            "text": "Termina in {0}"
           },
           {
             "uid": "EPISODE_ENDS_IN",
-            "text": "Event ends in {0}"
+            "text": "Evento termina in {0}"
           },
           {
             "uid": "EPISODE_NEW_EPISODE_CTA",
-            "text": "New Episode!!"
+            "text": "Nuovo Episodio!!"
           },
           {
             "uid": "EPISODE_SKIP_PROGRESS_BODY",
-            "text": "Do you want to instantly earn remaining @ec?¢ec:ec=current"
+            "text": "Vuoi guadagnare istantaneamente i rimanenti @ec?¢ec:ec=current"
           },
           {
             "uid": "EPISODE_SKIP_PROGRESS_TITLE",
-            "text": "Earn @ec¢ec:ec=current"
+            "text": "Guadagna @ec¢ec:ec=current"
           },
           {
             "uid": "EPISODE_SKIP_TIMEGATE_BODY",
-            "text": "Do you want to instantly finish this research?"
+            "text": "Vuoi terminare istantaneamente questa ricerca?"
           },
           {
             "uid": "EPISODE_SKIP_TIMEGATE_TITLE",
-            "text": "Finish Research"
+            "text": "Termina Ricerca"
           },
           {
             "uid": "EPISODE_START_RESEARCH_CTA",
-            "text": "Start Research"
+            "text": "Inizia Ricerca"
           },
           {
             "uid": "EQUIPMENT_ARMORY_REQUIRED",
-            "text": "Armory Required"
+            "text": "Armeria richiesta"
           },
           {
             "uid": "EQUIPMENT_INFO_AFFECTED_UNIT",
-            "text": "Affected Unit:"
+            "text": "Unità interessata:"
           },
           {
             "uid": "EQUIPMENT_INFO_CAPACITY",
-            "text": "Equipment Capacity:"
+            "text": "Capacità equipaggiamento:"
           },
           {
             "uid": "EQUIPMENT_LOCKED",
-            "text": "Collect {0} data fragments to unlock"
+            "text": "Raccogli {0} frammenti di dati per sbloccare"
           },
           {
             "uid": "EQUIPMENT_QUALITY_ADVANCED",
-            "text": "Advanced"
+            "text": "Avanzato"
           },
           {
             "uid": "EQUIPMENT_QUALITY_BASIC",
-            "text": "Basic"
+            "text": "Base"
           },
           {
             "uid": "EQUIPMENT_QUALITY_ELITE",
@@ -1597,55 +1597,55 @@
           },
           {
             "uid": "EQUIPMENT_QUALITY_UNIT",
-            "text": "Unit"
+            "text": "Unità"
           },
           {
             "uid": "EQUIPMENT_REQUIRES_BUILDING",
-            "text": "Requires {0} building level {1}"
+            "text": "Richiede {0} livello {1}"
           },
           {
             "uid": "EQUIPMENT_RESEARCH_LOCKED",
-            "text": "You must build an Armory first."
+            "text": "Devi prima costruire un'Armeria."
           },
           {
             "uid": "EQUIPMENT_TAB_ALL",
-            "text": "All"
+            "text": "Tutti"
           },
           {
             "uid": "EQUIPMENT_TAB_HEROES",
-            "text": "Heroes"
+            "text": "Eroi"
           },
           {
             "uid": "EQUIPMENT_TAB_SPECIALATTACKS",
-            "text": "Starships"
+            "text": "Navi stellari"
           },
           {
             "uid": "EQUIPMENT_TAB_STRUCTURES",
-            "text": "Structures"
+            "text": "Strutture"
           },
           {
             "uid": "EQUIPMENT_TAB_TROOPS",
-            "text": "Troops"
+            "text": "Truppe"
           },
           {
             "uid": "EQUIPMENT_TAB_UNITS",
-            "text": "Units"
+            "text": "Unità"
           },
           {
             "uid": "EQUIPMENT_TAB_VEHICLES",
-            "text": "Vehicles"
+            "text": "Veicoli"
           },
           {
             "uid": "EQUIPMENT_UPGRADE_LOCKED",
-            "text": "Collect {0} data fragments to upgrade"
+            "text": "Raccogli {0} frammenti di dati per potenziare"
           },
           {
             "uid": "ERROR",
-            "text": "Error"
+            "text": "Errore"
           },
           {
             "uid": "EVENT_DETAILS_HEADER_ANH40",
-            "text": "40th Anniversary Objectives"
+            "text": "Obiettivi 40° Anniversario"
           },
           {
             "uid": "EVENT_DETAILS_HEADER_ANH40RR",
